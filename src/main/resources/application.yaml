@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: StudentDetailsManagmentApplication
+
+  datasource:
+    url: jdbc:oracle:thin:@localhost:1521:orcl
+    driver-class-name: oracle.jdbc.OracleDriver
+    username: Om
+    password: garje
+    
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  
+  mvc:
+    view:
+      prefix: /WEB-INF/views/
+    
+      suffix: .jsp 	
+  mail:
+   host: smtp.gmail.com
+   port: 587
+   username: vishwajitgarje4@gmail.com
+   password: ${GMAIL_APP_PASSWORD}
+   properties:
+     mail:
+       smtp:
+        auth: true
+        starttls:
+           enable: true
